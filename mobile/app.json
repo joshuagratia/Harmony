@@ -1,0 +1,73 @@
+{
+  "expo": {
+    "name": "Harmony",
+    "slug": "harmony",
+    "scheme": "harmony",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.exemple.harmony",
+      "infoPlist": {
+        "ITSAppUsesNonExemptEncryption": false
+      }
+    },
+    "android": {
+      "package": "com.exemple.harmony",
+      "adaptiveIcon": {
+        "backgroundColor": "#000000",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false,
+      "permissions": [
+        "android.permission.USE_EXACT_ALARM",
+        "android.permission.SCHEDULE_EXACT_ALARM",
+        "android.permission.RECEIVE_BOOT_COMPLETED"
+      ],
+      "blockedPermissions": [
+        "android.permission.WRITE_CONTACTS"
+      ]
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-sharing",
+      [
+        "expo-calendar",
+        {
+          "calendarPermission": "Harmony affiche vos rendez-vous Google et Outlook et y copie les vôtres si vous le choisissez.",
+          "remindersPermission": "Harmony peut lire vos rappels."
+        }
+      ],
+      [
+        "expo-notifications",
+        {
+          "color": "#000000"
+        }
+      ],
+      [
+        "expo-local-authentication",
+        {
+          "faceIDPermission": "Face ID protège l’accès à Harmony et à vos éléments confidentiels."
+        }
+      ],
+      "expo-background-task",
+      [
+        "expo-contacts",
+        {
+          "contactsPermission": "Harmony lit vos contacts pour ajouter des participants, préparer des messages WhatsApp et vous rappeler les anniversaires. Rien ne quitte le téléphone."
+        }
+      ]
+    ],
+    "extra": {
+      "aiUrl": "",
+      "aiKey": ""
+    }
+  }
+}

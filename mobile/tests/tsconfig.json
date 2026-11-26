@@ -1,0 +1,22 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "commonjs",
+    "strict": true,
+    "skipLibCheck": true,
+    "outDir": ".build",
+    "rootDir": "../src/lib"
+  },
+  "files": [
+    "../src/lib/dates.ts",
+    "../src/lib/parse.ts",
+    "../src/lib/agenda.ts",
+    "../src/lib/seed.ts",
+    "../src/lib/types.ts",
+    "../src/lib/tasks.ts",
+    "../src/lib/blocks.ts",
+    "../src/lib/day.ts",
+    "../src/lib/bills.ts",
+    "../src/lib/whatsapp.ts"
+  ]
+}
